@@ -1,0 +1,13 @@
+frame_id,disease,confidence,ndvi_health_pct,timestamp
+1,Healthy,0.911,98.6,12:02:05
+2,Early Blight,0.820,97.9,12:02:05
+3,Late Blight,0.791,87.7,12:02:05
+4,Healthy,0.900,98.7,12:02:05
+5,Leaf Mold,0.744,76.7,12:02:05
+6,Bacterial Spot,0.809,97.6,12:02:05
+7,Healthy,0.910,98.6,12:02:05
+8,Mosaic Virus,0.929,94.9,12:02:05
+9,Early Blight,0.918,97.7,12:02:05
+10,Healthy,0.966,98.6,12:02:05
+11,Late Blight,0.805,86.3,12:02:05
+12,Bacterial Spot,0.761,97.4,12:02:05
