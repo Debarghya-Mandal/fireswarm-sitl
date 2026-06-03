@@ -1,0 +1,10 @@
+frame_id,zone,lat,lon,disease,confidence,ndvi,risk_score,soil_moisture,humidity,timestamp
+1,Zone-A North,47.3977,8.5456,Healthy,0.937,98.5,25.0,55.9,87.1,15:49:42
+2,Zone-B North,47.398,8.5456,Early Blight,0.793,91.0,0.0,45.7,66.9,15:49:42
+3,Zone-C North,47.3983,8.5456,Late Blight,0.869,84.1,15.0,83.2,75.3,15:49:42
+4,Zone-A Mid,47.3977,8.546,Healthy,0.898,98.7,0.0,57.0,85.0,15:49:42
+5,Zone-B Mid,47.398,8.546,Bacterial Spot,0.816,96.7,25.0,32.6,86.5,15:49:42
+6,Zone-C Mid,47.3983,8.546,Leaf Mold,0.772,88.2,20.0,60.5,49.8,15:49:42
+7,Zone-A South,47.3977,8.5464,Healthy,0.96,98.7,0.0,55.1,54.8,15:49:42
+8,Zone-B South,47.398,8.5464,Mosaic Virus,0.795,94.9,15.0,86.7,58.0,15:49:42
+9,Zone-C South,47.3983,8.5464,Healthy,0.962,98.6,20.0,56.7,75.8,15:49:42
